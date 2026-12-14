@@ -141,3 +141,6 @@ Tutto da Desktop Commander sul PC di Mirco, con Python. Il connettore GitHub non
 - Copia del template: l'originale e' qui in `automation/nuovo_articolo.py`; se si corregge uno, allineare l'altro nel sito clonato (o viceversa).
 
 **ENCICLOPEDIA: se serve, leggi `docs/ENCICLOPEDIA.md` (modello pronto nella repo `crypto`; elenchi a pillole come il blog).**
+
+## SCOPO DEL SITO (14/12/2026)
+medical.ipermark.com: shop di strumenti medici di libera vendita (senza prescrizione) per dottori, professionisti e privati, su tutta la branca salute. Clone di mistraltemplate1 (IT+EN, shop attivo). Da fare: categorie shop (per branca), testi home/chi siamo al posto dei segnaposto, prodotti.
